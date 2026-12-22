@@ -1,7 +1,7 @@
 # Khadamat Backend
 
 > [!NOTE]
-> This is an older personal project, shared publicly as-is and free for anyone to use or learn from. It is no longer updated or maintained, and it does not reflect my current skills or the standard of my professional work, so please do not use it to evaluate me.
+> This is an older project, shared publicly as-is and free for anyone to use or learn from. It is no longer updated or maintained, and it does not reflect my current skills or the standard of my professional work, so please do not use it to evaluate me.
 
 A Laravel backend and admin panel for a mobile app where users publish listings in a three-level category tree and can promote them as sponsored. It also serves a films and series section to the app.
 
